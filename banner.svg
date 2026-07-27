@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="Hanouf Almogri · statistics graduate learning data engineering">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#211A1D"/>
+      <stop offset="60%" stop-color="#2B1F24"/>
+      <stop offset="100%" stop-color="#661B30"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B31E44"/>
+      <stop offset="100%" stop-color="#B31E44" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="240" rx="14" fill="url(#bg)"/>
+
+  <!-- path motif: a road still being built -->
+  <g stroke="#B31E44" stroke-width="1.6" fill="none">
+    <path d="M630 130 L700 130 L760 100 L830 100" opacity="0.9"/>
+    <path d="M830 100 L900 100" opacity="0.5" stroke-dasharray="7 7"/>
+    <path d="M900 100 L950 70" opacity="0.3" stroke-dasharray="5 8"/>
+  </g>
+  <g fill="#211A1D" stroke="#B31E44" stroke-width="2.4">
+    <circle cx="630" cy="130" r="8"/>
+    <circle cx="760" cy="100" r="8"/>
+  </g>
+  <circle cx="830" cy="100" r="7" fill="#B31E44"/>
+  <g fill="none" stroke="#B31E44" stroke-width="1.8" opacity="0.45">
+    <circle cx="900" cy="100" r="7"/>
+    <circle cx="950" cy="70" r="6"/>
+  </g>
+
+  <text x="56" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="15" letter-spacing="4" fill="#B31E44">RIYADH · SA</text>
+  <text x="56" y="150" font-family="Georgia, 'Times New Roman', serif"
+        font-size="46" fill="#FFFFFF">Hanouf Almogri</text>
+  <text x="58" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-size="17" fill="#E8D5DA">statistics graduate · learning data engineering</text>
+
+  <rect x="56" y="206" width="520" height="2" fill="url(#rule)"/>
+</svg>
