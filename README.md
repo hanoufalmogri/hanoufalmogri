@@ -14,7 +14,7 @@
 
 ---
 
-### 🧮 About
+### About
 
 I've liked numbers for an embarrassingly long time — **financial ones especially.** Every figure has to tie back to another figure, and when it doesn't, there's a reason worth finding.
 
@@ -22,15 +22,15 @@ Statistics gave me the tools. Data engineering is where I want to use them, beca
 
 ---
 
-### 🕵️‍♀️ Three things I've done
+### Three things I've done
 
 > **🔍 Found a workbook quietly lying to two teams**
 > Dates stored as serial numbers in some rows, text in others — cohort filters had been silently dropping people. Plus two formulas computing the same metric and *disagreeing*. Nothing exotic. A schema would have prevented all three.
 
-> **🗄️ So I built my first real schema** → [`program-registration-schema`](https://github.com/hanoufalmogri/program-registration-schema)
+> **So I built my first real schema** → [`program-registration-schema`](https://github.com/hanoufalmogri/program-registration-schema)
 > PostgreSQL on AWS RDS · Drizzle ORM · actual migrations, not vibes.
 
-> **📊 880,000 emergency response records**
+> **880,000 emergency response records**
 > Where I learned that every shortcut in your preprocessing eventually shows up in your results.
 
 ---
@@ -45,20 +45,14 @@ Statistics gave me the tools. Data engineering is where I want to use them, beca
 
 **This month's homework** ![dbt](https://img.shields.io/badge/dbt-661B30?style=flat-square) ![Airflow](https://img.shields.io/badge/Airflow-661B30?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-661B30?style=flat-square)
 
-<br/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=hanoufalmogri&show_icons=true&hide_border=true&bg_color=00000000&title_color=B31E44&icon_color=B31E44&text_color=808080" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanoufalmogri&layout=compact&hide_border=true&bg_color=00000000&title_color=B31E44&text_color=808080" />
+### Contact Me Via
 
-<br/><br/>
-
-### 🤝 Say hi
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE/)
-[![Email](https://img.shields.io/badge/Email-B31E44?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanouf-almogri/)
+[![Email](https://img.shields.io/badge/Email-B31E44?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanoufalmogri@gmail.com)
 
 <br/>
 
-*Not a data engineering expert yet — walking that road on purpose.* 🚶‍♀️
+*Not a data engineering expert yet but walking that road on purpose.* 
 
 </div>
