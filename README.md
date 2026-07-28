@@ -15,7 +15,7 @@
 
 ### About
 
-I've liked numbers for an embarrassingly long time — **financial ones especially.** Every figure has to tie back to another figure, and when it doesn't, there's a reason worth finding.
+I've liked numbers for an embarrassingly long time, **financial ones especially.** Every figure has to tie back to another figure, and when it doesn't, there's a reason worth finding.
 
 I build **the systems those numbers live in**: ingestion, warehouses, transformation layers, and the tests that stop bad data from quietly becoming a report. Statistics degree underneath it, but the part I actually want to do is upstream of the analysis.
 
