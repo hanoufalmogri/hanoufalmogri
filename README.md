@@ -8,8 +8,7 @@
 
 ![Riyadh](https://img.shields.io/badge/Riyadh-B31E44?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Data Engineering](https://img.shields.io/badge/Data_Engineering-661B30?style=for-the-badge&logo=databricks&logoColor=white)
-![Open to internships](https://img.shields.io/badge/Open_to_DE_internships-211A1D?style=for-the-badge&logo=github&logoColor=B31E44)
-
+![Dal — Data Science & AI](https://img.shields.io/badge/Dal_%C2%B7_Data_Science_%26_AI-211A1D?style=for-the-badge&logo=github&logoColor=B31E44)
 </div>
 
 ---
