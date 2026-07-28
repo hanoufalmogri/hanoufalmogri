@@ -2,37 +2,40 @@
 
 <img src="banner.svg" alt="Hanouf Almogri" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=B31E44&center=true&vCenter=true&width=650&lines=Statistics+graduate+%F0%9F%93%8A;Learning+data+engineering+%F0%9F%9B%A0%EF%B8%8F;In+love+with+financial+numbers+%F0%9F%92%B0;Reconciliation+is+my+idea+of+fun+%E2%9C%A8" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=B31E44&center=true&vCenter=true&width=700&lines=To+be+Data+engineer+in+love+with+financial+data+systems;Every+figure+should+tie+back+to+another+figure;Fond+of+numbers+that+reconcile" alt="typing" />
 
 <br/>
 
 ![Riyadh](https://img.shields.io/badge/Riyadh-B31E44?style=for-the-badge&logo=googlemaps&logoColor=white)
-![B.Sc Statistics](https://img.shields.io/badge/B.Sc_Statistics-661B30?style=for-the-badge&logo=r&logoColor=white)
+![Data Engineering](https://img.shields.io/badge/Data_Engineering-661B30?style=for-the-badge&logo=databricks&logoColor=white)
 ![Open to internships](https://img.shields.io/badge/Open_to_DE_internships-211A1D?style=for-the-badge&logo=github&logoColor=B31E44)
 
 </div>
 
 ---
 
- 
 ### About
 
 I've liked numbers for an embarrassingly long time — **financial ones especially.** Every figure has to tie back to another figure, and when it doesn't, there's a reason worth finding.
 
-Statistics gave me the tools. Data engineering is where I want to use them, because the fun part turns out to be **upstream of the analysis.**
+I build **the systems those numbers live in**: ingestion, warehouses, transformation layers, and the tests that stop bad data from quietly becoming a report. Statistics degree underneath it, but the part I actually want to do is upstream of the analysis.
 
 ---
 
-### Three things I've done
+### Three things I've built
 
-> **🔍 Found a workbook quietly lying to two teams**
-> Dates stored as serial numbers in some rows, text in others — cohort filters had been silently dropping people. Plus two formulas computing the same metric and *disagreeing*. Nothing exotic. A schema would have prevented all three.
+> **🚑 Modeled ambulance response times for the Saudi Red Crescent** → [`SRCA-GP`](https://github.com/hanoufalmogri/SRCA-GP)
+> Graduation project, King Saud University — first place for best graduation project in the Department of Statistics & Operations Research, and the Dean's Award for best scientific poster. 123,594 real emergency cases from Riyadh, under IRB approval. Welch's ANOVA with Games-Howell post-hoc and omega-squared effect sizes, confirmed against a multi-factor regression, then Ward's clustering to collapse 33 incident types into 4 operational groups. Incident type dominated — effect size 0.66, roughly triple dispatch level. Shipped as a Shiny app so a dispatcher can get a predicted response time for an actual scenario rather than a coefficient table. Code is public; the data cannot be.
 
-> **So I built my first real schema** → [`program-registration-schema`](https://github.com/hanoufalmogri/program-registration-schema)
-> PostgreSQL on AWS RDS · Drizzle ORM · actual migrations, not vibes.
+<br/>
 
-> **880,000 emergency response records**
-> Where I learned that every shortcut in your preprocessing eventually shows up in your results.
+> **🧩 Turned a real operational process into a schema** → [`program-registration-schema`](https://github.com/hanoufalmogri/program-registration-schema)
+> I run program operations at [Dal](https://github.com/daldata-ai), which first meant watching a workbook quietly lie to two teams: dates stored as serial numbers in some rows and text in others, so cohort filters had been silently dropping people, plus two formulas computing the same metric and *disagreeing*. So I modeled it properly — registration forms, applicants, tracks, applications, selection, placements. PostgreSQL · Drizzle ORM · real migrations, with integrity enforced in the database rather than in application code: foreign keys, indexes, and a composite unique on `(applicant_id, track_id)` so one applicant can't occupy the same track twice.
+
+<br/>
+
+> **🗄️ A financial data platform over 2.79M transactions** → [`OB-Financial-Analytics-Pipeline`](https://github.com/hanoufalmogri/OB-Financial-Analytics-Pipeline)
+> Python ingestion → PostgreSQL raw layer → dbt staging → dimensional marts → analytics, with tests enforcing business invariants. Reviewed 13.3M source rows before deciding how to model the transaction fact table. Flagged probable duplicates for audit rather than deleting them, kept zero-amount rows because their meaning is ambiguous, and used a LEFT JOIN on incomplete fraud labels instead of silently dropping unlabeled transactions.
 
 ---
 
@@ -40,20 +43,32 @@ Statistics gave me the tools. Data engineering is where I want to use them, beca
 
 ### 🛠️ Stack
 
-<img src="https://skillicons.dev/icons?i=postgres,python,ts,aws,docker,git&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,python,ts,r,git&theme=dark" />
 
-**Comfortable** ![SQL](https://img.shields.io/badge/SQL-B31E44?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B31E44?style=flat-square) ![Python](https://img.shields.io/badge/pandas-B31E44?style=flat-square) ![R](https://img.shields.io/badge/R-B31E44?style=flat-square)
+**Shipped with**
+![SQL](https://img.shields.io/badge/SQL-B31E44?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B31E44?style=flat-square)
+![dbt](https://img.shields.io/badge/dbt-B31E44?style=flat-square)
+![Dimensional Modeling](https://img.shields.io/badge/Dimensional_Modeling-B31E44?style=flat-square)
+![Python](https://img.shields.io/badge/Python-B31E44?style=flat-square)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-B31E44?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-B31E44?style=flat-square)
+![R / Shiny](https://img.shields.io/badge/R_%2F_Shiny-B31E44?style=flat-square)
 
-**This month's homework** ![dbt](https://img.shields.io/badge/dbt-661B30?style=flat-square) ![Airflow](https://img.shields.io/badge/Airflow-661B30?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-661B30?style=flat-square)
+**Learning next**
+![Incremental Ingestion](https://img.shields.io/badge/Incremental_Ingestion-661B30?style=flat-square)
+![Orchestration](https://img.shields.io/badge/Orchestration-661B30?style=flat-square)
+![Idempotency & Backfills](https://img.shields.io/badge/Idempotency_%26_Backfills-661B30?style=flat-square)
+![Data Contracts](https://img.shields.io/badge/Data_Contracts-661B30?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-661B30?style=flat-square)
 
-
-### Contact Me Via
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanouf-almogri/)
-[![Email](https://img.shields.io/badge/Email-B31E44?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanoufalmogri@gmail.com)
+<sub>Everything in the first row appears in a repo above. The second row is what my next project is for.</sub>
 
 <br/>
 
-*Not a data engineering expert yet but walking that road on purpose.* 
+### Reach me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanouf-almogri/)
+[![Email](https://img.shields.io/badge/Email-B31E44?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanoufalmogri@gmail.com)
 
 </div>
