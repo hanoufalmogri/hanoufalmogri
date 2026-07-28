@@ -14,45 +14,27 @@
 
 ---
 
-### About
-
-I've liked numbers for an embarrassingly long time — **financial ones especially.** Every figure has to tie back to another figure, and when it doesn't, there's a reason worth finding.
-
-Statistics gave me the tools. Data engineering is where I want to use them, because the fun part turns out to be **upstream of the analysis.**
-
----
-
-### Three things I've done
-
-> **🔍 Found a workbook quietly lying to two teams**
-> Dates stored as serial numbers in some rows, text in others — cohort filters had been silently dropping people. Plus two formulas computing the same metric and *disagreeing*. Nothing exotic. A schema would have prevented all three.
-
-> **So I built my first real schema** → [`program-registration-schema`](https://github.com/hanoufalmogri/program-registration-schema)
-> PostgreSQL on AWS RDS · Drizzle ORM · actual migrations, not vibes.
-
-> **880,000 emergency response records**
-> Where I learned that every shortcut in your preprocessing eventually shows up in your results.
-
----
-
-<div align="center">
-
-### 🛠️ Stack
-
-<img src="https://skillicons.dev/icons?i=postgres,python,ts,aws,docker,git&theme=dark" />
-
-**Comfortable** ![SQL](https://img.shields.io/badge/SQL-B31E44?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B31E44?style=flat-square) ![Python](https://img.shields.io/badge/pandas-B31E44?style=flat-square) ![R](https://img.shields.io/badge/R-B31E44?style=flat-square)
-
-**This month's homework** ![dbt](https://img.shields.io/badge/dbt-661B30?style=flat-square) ![Airflow](https://img.shields.io/badge/Airflow-661B30?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-661B30?style=flat-square)
-
-
-### Contact Me Via
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanouf-almogri/)
-[![Email](https://img.shields.io/badge/Email-B31E44?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanoufalmogri@gmail.com)
-
-<br/>
-
-*Not a data engineering expert yet but walking that road on purpose.* 
-
-</div>
+ 
+## Currently
+ 
+Working on production-oriented pipeline engineering — incremental loading, orchestration, schema evolution, and how pipelines fail and recover. Interested in fintech and other domains where transactional data has to reconcile.
+ 
+## Selected Work
+ 
+**[OB-Financial-Analytics-Pipeline](https://github.com/hanoufalmogri/OB-Financial-Analytics-Pipeline)**
+End-to-end financial data platform: 2.79M transactions through Python ingestion, a PostgreSQL raw layer, dbt staging and dimensional marts, data-quality tests enforcing business invariants, and an analytics/product layer.
+ 
+**[program-registration-schema](https://github.com/hanoufalmogri/program-registration-schema)**
+PostgreSQL relational model for multi-track applications, selection, and placement workflows, derived from a real operational system. Integrity enforced in the database — foreign keys, composite uniqueness, indexes. Drizzle ORM, TypeScript.
+ 
+**[SRCA-GP](https://github.com/hanoufalmogri/SRCA-GP)**
+Statistical modeling of emergency medical response times using real operational data: robust inference, transformations, ANOVA and multiple comparisons, effect sizes, model validation, and an R/Shiny prediction application. Code is public; the underlying dataset is confidential.
+ 
+**[purchase-intention-prediction](https://github.com/hanoufalmogri/purchase-intention-prediction)**
+Classification pipeline with model comparison across Logistic Regression, Random Forest, and Gradient Boosting, evaluated on ROC-AUC and precision/recall under class imbalance. Served via FastAPI and Gradio, containerized with Docker.
+ 
+## Background
+ 
+B.Sc Statistics. Moved from statistical modeling into applied machine learning, and from there into the data systems underneath both — schema design, transformation layers, and data quality. Operations Lead and Product Manager at [Dal](https://github.com/daldata-ai), a Saudi non-profit for data science and AI, where most of my work is the data infrastructure behind the programs.
+ 
+[LinkedIn](https://www.linkedin.com/in/hanouf-almogri/) · hanoufalmogri@gmail.com
