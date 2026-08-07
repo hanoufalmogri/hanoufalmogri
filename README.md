@@ -2,12 +2,12 @@
 
 <img src="banner.svg" alt="Hanouf Almogri" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=B31E44&center=true&vCenter=true&width=700&lines=To+be+Data+engineer+in+love+with+financial+data+systems;Every+figure+should+tie+back+to+another+figure;Fond+of+numbers+that+reconcile" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=B31E44&center=true&vCenter=true&width=700&lines=Building+reliable+data+systems+and+analytical+products;Every+figure+should+tie+back+to+another+figure;Fond+of+numbers+that+reconcile" alt="typing" />
 
 <br/>
 
 ![Riyadh](https://img.shields.io/badge/Riyadh-B31E44?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Data Engineering](https://img.shields.io/badge/Data_Engineering-661B30?style=for-the-badge&logo=databricks&logoColor=white)
+![Data Systems & Analytics](https://img.shields.io/badge/Data_Engineering-661B30?style=for-the-badge&logo=databricks&logoColor=white)
 ![Dal — Data Science & AI](https://img.shields.io/badge/Dal_%C2%B7_Data_Science_%26_AI-211A1D?style=for-the-badge&logo=github&logoColor=B31E44)
 </div>
 
@@ -15,9 +15,8 @@
 
 ### About
 
-I've liked numbers for an embarrassingly long time, **financial ones especially.** Every figure has to tie back to another figure, and when it doesn't, there's a reason worth finding.
-
-I build **the systems those numbers live in**: ingestion, warehouses, transformation layers, and the tests that stop bad data from quietly becoming a report. Statistics degree underneath it, but the part I actually want to do is upstream of the analysis.
+I've liked numbers for an embarrassingly long time, financial ones especially. Every figure should tie back to another figure, and when it does not, there is usually a reason worth finding.
+I build reliable data products across the data lifecycle: relational models, ingestion workflows, transformation layers, quality controls, and statistical analysis. My background in statistics shapes how I validate data and interpret results; my engineering work focuses on making those results trustworthy, reproducible, and useful.
 
 ---
 
