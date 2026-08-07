@@ -7,7 +7,7 @@
 <br/>
 
 ![Riyadh](https://img.shields.io/badge/Riyadh-B31E44?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Data Systems & Analytics](https://img.shields.io/badge/Data_Engineering-661B30?style=for-the-badge&logo=databricks&logoColor=white)
+![Data Systems & Analytics](https://img.shields.io/badge/Data_Systems_&_Analytics-661B30?style=for-the-badge&logo=databricks&logoColor=white)
 ![Dal — Data Science & AI](https://img.shields.io/badge/Dal_%C2%B7_Data_Science_%26_AI-211A1D?style=for-the-badge&logo=github&logoColor=B31E44)
 </div>
 
